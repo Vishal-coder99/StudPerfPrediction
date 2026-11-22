@@ -272,6 +272,7 @@ BCA | Python | SQL | Machine Learning
 
 ---
 
+<<<<<<< HEAD
 <p align="center">
   <strong>Built with Python and Machine Learning ❤️</strong>
 </p>
@@ -279,3 +280,37 @@ BCA | Python | SQL | Machine Learning
 <p align="center">
   ⭐ If you find this project useful, consider giving it a star!
 </p>
+=======
+## 📊 Experimental Results
+
+Tested on an 80/20 Train-Test split ($800$ training samples, $200$ test samples):
+
+### Regression Performance (Final Marks)
+- **Mean Absolute Error (MAE)**: `3.14 marks`
+- **Root Mean Squared Error (RMSE)**: `3.88 marks`
+- **$R^2$ Score**: `0.8921` ($89.2\%$ of variance explained)
+
+### Classification Performance (Pass / Fail)
+- **Accuracy**: `99.00%`
+- **Precision**: `99.00%`
+- **Recall**: `100.00%`
+- **F1-Score**: `99.50%`
+
+---
+
+## 🎓 Viva Questions & Answers (Exam Preparation)
+
+### Q1: Why did you split the dataset before applying feature scaling?
+> **Answer**: To prevent **Data Leakage**. If we calculate the mean and standard deviation on the whole dataset before splitting, information from the test set leaks into the training pipeline, leading to overly optimistic evaluation results.
+
+### Q2: What is the difference between $R^2$ Score and RMSE?
+> **Answer**: 
+> - **RMSE** is scale-dependent (measured in marks); it tells us the standard deviation of our prediction errors.
+> - **$R^2$ Score** is scale-independent ($0$ to $1$ or negative); it measures the proportion of total variance in the target variable that is explained by the regression model.
+
+### Q3: Why use Logistic Regression instead of Linear Regression for Pass/Fail?
+> **Answer**: Linear Regression can output continuous values $< 0$ or $> 1$, which do not represent valid probabilities. Logistic Regression squashes values between $0$ and $1$ via the **Sigmoid** activation function, ensuring calibrated probabilities for binary classification.
+
+### Q4: Which feature has the highest positive correlation with final marks?
+> **Answer**: Previous marks and daily study hours have the strongest positive correlation, followed by attendance percentage
+>>>>>>> ce7365b (Update README)
